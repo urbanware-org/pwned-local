@@ -19,9 +19,9 @@ Check for exposed password matches inside the giant password list of [haveibeenp
 
 The [haveibeenpwned.com](https://haveibeenpwned.com/Passwords) website provides a giant password list to check for exposed passwords. Despite its privacy protections, many users are understandably reluctant to enter their passwords online.
 
-Alternatively, the website used to provide the password list as a downloadable plain text file and *pwned-local* allows to search that list for exposed passwords offline on the local machine.
+Alternatively, the website provides the password list as a downloadable plain text file and *pwned-local* allows to search that list for exposed passwords offline on the local machine.
 
-This is just a rudimentary tool which simply processes the password list line by line, which is not really performant. Furthermore, the code should be revised in general.
+This is just a rudimentary tool which simply processes the password list line by line, which is not really performant, and also the code should be revised in general.
 
 > [!NOTE]
 > The password list is no longer directly downloadable as a plain text file from the website and has to be obtained another way. For details see the the [password list](#password-list) information inside the [requirements](#requirements) section below.
