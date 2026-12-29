@@ -21,12 +21,12 @@ The [haveibeenpwned.com](https://haveibeenpwned.com/Passwords) website provides 
 
 Alternatively, the website used to provide the password list as a downloadable plain text file and *pwned-local* allows to search that list for exposed passwords offline on the local machine.
 
-However, the password list is no longer directly downloadable as a plain text file from the website and has to be obtained another way. For details see the the [password list](#password-list) information inside the [requirements](#requirements) section below.
-
 This is just a rudimentary tool which simply processes the password list line by line, which is not really performant. Furthermore, the code should be revised in general.
 
 > [!NOTE]
-> This project was **officially discontinued** as of August 2025 and is **no longer maintained**.
+> The password list is no longer directly downloadable as a plain text file from the website and has to be obtained another way. For details see the the [password list](#password-list) information inside the [requirements](#requirements) section below.
+> 
+> Furthermore, this project was **officially discontinued** as of August 2025 and is **no longer maintained**.
 
 [Top](#pwned-local)
 
